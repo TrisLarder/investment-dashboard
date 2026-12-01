@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-11-30 20:14 UTC",
-  "build": "736c9f8",
-  "market_status": "0 feed issues · 4 stale",
+  "generated_at": "2026-12-01 01:52 UTC",
+  "build": "b4e5c3f",
+  "market_status": "0 feed issues · 3 stale",
   "headline": [
     "uk10",
     "de10",
@@ -104,13 +104,13 @@
     "us2": {
       "label": "US Treasury 2Y",
       "kind": "yield",
-      "value": 4.61,
-      "date": "2026-11-25",
+      "value": 4.69,
+      "date": "2026-11-27",
       "source": "FRED / U.S. Treasury",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -1.9999999999999574,
-      "change_5d": -18.99999999999995,
+      "change_1d": 8.000000000000007,
+      "change_5d": -6.99999999999994,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -118,13 +118,13 @@
     "us5": {
       "label": "US Treasury 5Y",
       "kind": "yield",
-      "value": 4.65,
-      "date": "2026-11-25",
+      "value": 4.74,
+      "date": "2026-11-27",
       "source": "FRED / U.S. Treasury",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -4.0000000000000036,
-      "change_5d": -23.999999999999932,
+      "change_1d": 8.999999999999986,
+      "change_5d": -12.00000000000001,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -132,13 +132,13 @@
     "us10": {
       "label": "US Treasury 10Y",
       "kind": "yield",
-      "value": 4.85,
-      "date": "2026-11-25",
+      "value": 4.94,
+      "date": "2026-11-27",
       "source": "FRED / U.S. Treasury",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -6.00000000000005,
-      "change_5d": -22.000000000000064,
+      "change_1d": 9.000000000000075,
+      "change_5d": -9.999999999999964,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -202,13 +202,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3628.82887,
+      "value": 3596.86714,
       "date": "2026-12-01",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.054579823630351854,
-      "change_5d": 1.720050277134333,
+      "change_1d": -0.9348716888165076,
+      "change_5d": 0.8241279564589643,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +216,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 43.22999954223633,
-      "date": "2026-11-30",
+      "value": 43.165000915527344,
+      "date": "2026-12-01",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.14594418330906578,
-      "change_5d": 5.3490915145273155,
+      "change_1d": -0.004630623799817268,
+      "change_5d": 5.190693495883036,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +231,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1294.199951171875,
-      "date": "2026-11-30",
+      "value": 1289.0,
+      "date": "2026-12-01",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -1.499358617560942,
-      "change_5d": 0.3722604829322629,
+      "change_1d": -1.895123217245298,
+      "change_5d": -0.031024073715546496,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -302,8 +302,8 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 83.94237585995305,
-      "date": "2026-11-30",
+      "value": 83.32832303279605,
+      "date": "2026-12-01",
       "source": "Derived",
       "decimals": 1,
       "stale": false,
@@ -406,13 +406,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.556000232696533,
-      "date": "2026-11-30",
+      "value": 5.539000034332275,
+      "date": "2026-12-01",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.7069065240171479,
-      "change_5d": 1.4423953400378942,
+      "change_1d": 0.39876445852840003,
+      "change_5d": 1.1320028326406995,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -421,13 +421,13 @@
     "uranium": {
       "label": "Uranium equities proxy (URA)",
       "kind": "price",
-      "value": 29.860000610351562,
+      "value": 29.84000015258789,
       "date": "2026-11-30",
       "source": "Global X Uranium ETF via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.3654457739215706,
-      "change_5d": 11.459498282603132,
+      "change_1d": 2.2968806120725604,
+      "change_5d": 11.384841854532324,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -436,25 +436,25 @@
     "cftc_yen": {
       "label": "CFTC yen leveraged funds",
       "kind": "position",
-      "value": 1672.0,
-      "date": "2026-11-17",
+      "value": 2286.0,
+      "date": "2026-11-24",
       "source": "CFTC Traders in Financial Futures",
       "prefix": "",
       "decimals": 0,
-      "change_1d": 50.22461814914645,
-      "change_5d": 0.6622516556291425,
+      "change_1d": 36.72248803827751,
+      "change_5d": 12.944664031620556,
       "change_unit": "%",
-      "stale": true,
+      "stale": false,
       "feed_status": "ok",
-      "long": 2072.0,
+      "long": 2686.0,
       "short": 400.0,
-      "pct_oi": 8.028811524609845
+      "pct_oi": 10.274157303370785
     },
     "vix_front": {
       "label": "VIX front future",
       "kind": "index",
-      "value": 22.8402,
-      "date": "2026-11-27",
+      "value": 21.4069,
+      "date": "2026-12-01",
       "source": "Cboe official settlement",
       "decimals": 2,
       "stale": false,
@@ -464,8 +464,8 @@
     "vix_second": {
       "label": "VIX second future",
       "kind": "index",
-      "value": 22.7857,
-      "date": "2026-11-27",
+      "value": 21.6155,
+      "date": "2026-12-01",
       "source": "Cboe official settlement",
       "decimals": 2,
       "stale": false,
@@ -475,13 +475,13 @@
     "vix_curve": {
       "label": "VIX front – second",
       "kind": "index",
-      "value": 0.05450000000000088,
-      "date": "2026-11-27",
+      "value": -0.20860000000000056,
+      "date": "2026-12-01",
       "source": "Derived from Cboe official settlements",
       "decimals": 2,
       "stale": false,
       "feed_status": "derived",
-      "signal": "BACKWARDATION"
+      "signal": "CONTANGO"
     },
     "sonia": {
       "label": "SONIA",
@@ -515,7 +515,7 @@
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.5,
-      "date": "2026-11-30",
+      "date": "2026-12-01",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
@@ -528,7 +528,7 @@
     "us_jp_2y": {
       "label": "US–Japan 2Y spread",
       "kind": "spread",
-      "value": 273.50000000000006,
+      "value": 281.50000000000006,
       "date": "2026-10-30",
       "source": "Derived",
       "decimals": 0,
@@ -539,8 +539,8 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.5310725393056448,
-      "date": "2026-11-30",
+      "value": 1.5399512461092115,
+      "date": "2026-12-01",
       "source": "Derived",
       "decimals": 2,
       "stale": false,
@@ -654,8 +654,8 @@
       ]
     },
     "carry": {
-      "status": "CONFIRM",
-      "summary": "At least one high-specificity stress confirmation is active.",
+      "status": "ARM",
+      "summary": "No high-specificity forced-deleveraging confirmation.",
       "drivers": [
         {
           "label": "USD/JPY vs 200D",
@@ -667,11 +667,11 @@
         },
         {
           "label": "VIX curve",
-          "value": "Backwardation"
+          "value": "Contango"
         },
         {
           "label": "CFTC yen",
-          "value": "+8.0% OI"
+          "value": "+10.3% OI"
         }
       ]
     }
