@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02 10:45 UTC",
-  "build": "0e13065",
+  "generated_at": "2026-12-02 14:27 UTC",
+  "build": "75d8a9b",
   "market_status": "All feeds current",
   "headline": [
     "uk10",
@@ -20,13 +20,13 @@
     "uk2": {
       "label": "UK Gilt 2Y",
       "kind": "yield",
-      "value": 4.677298502695773,
-      "date": "2026-11-30",
+      "value": 4.7218820850994225,
+      "date": "2026-12-01",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 1.0664737489071818,
-      "change_5d": -0.2676293334450186,
+      "change_1d": null,
+      "change_5d": null,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -34,13 +34,13 @@
     "uk5": {
       "label": "UK Gilt 5Y",
       "kind": "yield",
-      "value": 4.835010553595788,
-      "date": "2026-11-30",
+      "value": 4.9074667419285145,
+      "date": "2026-12-01",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 1.4044933182118413,
-      "change_5d": -1.595961418433145,
+      "change_1d": null,
+      "change_5d": null,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -48,13 +48,13 @@
     "uk10": {
       "label": "UK Gilt 10Y",
       "kind": "yield",
-      "value": 5.168607528525945,
-      "date": "2026-11-30",
+      "value": 5.244587023424372,
+      "date": "2026-12-01",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 0.4271761622196557,
-      "change_5d": -2.4231373448895255,
+      "change_1d": null,
+      "change_5d": null,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -62,13 +62,13 @@
     "de2": {
       "label": "Germany 2Y",
       "kind": "yield",
-      "value": 3.08,
-      "date": "2026-12-01",
+      "value": 3.14,
+      "date": "2026-12-02",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 2.0000000000000018,
-      "change_5d": 3.000000000000025,
+      "change_1d": 6.000000000000005,
+      "change_5d": 13.000000000000034,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -76,13 +76,13 @@
     "de5": {
       "label": "Germany 5Y",
       "kind": "yield",
-      "value": 3.12,
-      "date": "2026-12-01",
+      "value": 3.18,
+      "date": "2026-12-02",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 2.0000000000000018,
-      "change_5d": 2.0000000000000018,
+      "change_1d": 6.000000000000005,
+      "change_5d": 13.000000000000034,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -90,13 +90,13 @@
     "de10": {
       "label": "Germany 10Y",
       "kind": "yield",
-      "value": 3.28,
-      "date": "2026-12-01",
+      "value": 3.33,
+      "date": "2026-12-02",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 2.0000000000000018,
-      "change_5d": 0.9999999999999787,
+      "change_1d": 5.000000000000027,
+      "change_5d": 10.999999999999988,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -202,13 +202,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3629.31763,
+      "value": 3645.36269,
       "date": "2026-12-02",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.3357519901799444,
-      "change_5d": -0.6863083747195686,
+      "change_1d": 0.7793321132091746,
+      "change_5d": -0.24724673740866843,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +216,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 43.94499969482422,
+      "value": 44.51499938964844,
       "date": "2026-12-02",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.6800302587367986,
-      "change_5d": 7.81403705703394,
+      "change_1d": 4.0118674715816205,
+      "change_5d": 9.212466199076097,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +231,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1299.4000244140625,
+      "value": 1317.800048828125,
       "date": "2026-12-02",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.35526532379270837,
-      "change_5d": 3.233500819976598,
+      "change_1d": 1.7763360466982014,
+      "change_5d": 4.6953285094852415,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -302,7 +302,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 82.58772682224995,
+      "value": 81.89066022648753,
       "date": "2026-12-02",
       "source": "Derived",
       "decimals": 1,
@@ -406,13 +406,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.647500038146973,
+      "value": 5.645500183105469,
       "date": "2026-12-02",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.6071919758982487,
-      "change_5d": 5.314682280189409,
+      "change_1d": 2.570857401523474,
+      "change_5d": 5.277388947408568,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -539,7 +539,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.5560776470663915,
+      "value": 1.5486799704710503,
       "date": "2026-12-02",
       "source": "Derived",
       "decimals": 2,
@@ -549,7 +549,7 @@
     "uk_funding_proxy": {
       "label": "UK 5Y funding proxy",
       "kind": "yield",
-      "value": 8.435010553595788,
+      "value": 8.507466741928514,
       "date": "2026-11-30",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
@@ -559,7 +559,7 @@
     "eu_funding_proxy": {
       "label": "Euro 5Y funding proxy",
       "kind": "yield",
-      "value": 6.720000000000001,
+      "value": 6.78,
       "date": "2026-11-30",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
@@ -633,11 +633,11 @@
       "drivers": [
         {
           "label": "UK 5Y",
-          "value": "-2 bp"
+          "value": "—"
         },
         {
           "label": "Germany 5Y",
-          "value": "+2 bp"
+          "value": "+13 bp"
         },
         {
           "label": "HY OAS",
