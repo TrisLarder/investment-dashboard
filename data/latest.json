@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04 15:57 UTC",
-  "build": "fa2d588",
+  "generated_at": "2026-12-04 20:44 UTC",
+  "build": "195ec19",
   "market_status": "All feeds current",
   "headline": [
     "uk10",
@@ -202,13 +202,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3739.25589,
-      "date": "2026-12-04",
+      "value": 3784.74398,
+      "date": "2026-12-05",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.5827293230183161,
-      "change_5d": 2.3176169972436433,
+      "change_1d": 0.013363323411019756,
+      "change_5d": 4.239643392466075,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +216,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 45.5,
+      "value": 46.31999969482422,
       "date": "2026-12-04",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.927576318243073,
-      "change_5d": 5.404591917440582,
+      "change_1d": 0.8579040594390408,
+      "change_5d": 7.304190449426784,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +231,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1349.0999755859375,
+      "value": 1356.199951171875,
       "date": "2026-12-04",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.420731697427823,
-      "change_5d": 2.6790433455979645,
+      "change_1d": 0.10332907390731005,
+      "change_5d": 3.2194174573271894,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -302,7 +302,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 82.18144813186812,
+      "value": 81.70863568513595,
       "date": "2026-12-04",
       "source": "Derived",
       "decimals": 1,
@@ -406,13 +406,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.625500202178955,
+      "value": 5.652500152587891,
       "date": "2026-12-04",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.13350252083721426,
-      "change_5d": 1.9666485393070365,
+      "change_1d": 0.6140997131168335,
+      "change_5d": 2.4560440339263856,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -421,13 +421,13 @@
     "uranium": {
       "label": "Uranium equities proxy (URA)",
       "kind": "price",
-      "value": 30.420000076293945,
+      "value": 30.024999618530273,
       "date": "2026-12-04",
       "source": "Global X Uranium ETF via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -2.7804436362341867,
-      "change_5d": 4.2852245345582185,
+      "change_1d": -4.0428292105588515,
+      "change_5d": 2.9310920123417183,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -436,19 +436,19 @@
     "cftc_yen": {
       "label": "CFTC yen leveraged funds",
       "kind": "position",
-      "value": 2286.0,
-      "date": "2026-11-24",
+      "value": 1117.0,
+      "date": "2026-12-01",
       "source": "CFTC Traders in Financial Futures",
       "prefix": "",
       "decimals": 0,
-      "change_1d": 36.72248803827751,
-      "change_5d": 12.944664031620556,
+      "change_1d": -51.13735783027123,
+      "change_5d": -34.79276123759486,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
-      "long": 2686.0,
+      "long": 1517.0,
       "short": 400.0,
-      "pct_oi": 10.274157303370785
+      "pct_oi": 5.0830489192263935
     },
     "vix_front": {
       "label": "VIX front future",
@@ -539,7 +539,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.5044437630554766,
+      "value": 1.4934960415969512,
       "date": "2026-12-04",
       "source": "Derived",
       "decimals": 2,
@@ -671,7 +671,7 @@
         },
         {
           "label": "CFTC yen",
-          "value": "+10.3% OI"
+          "value": "+5.1% OI"
         }
       ]
     }
