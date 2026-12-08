@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 05:42 UTC",
-  "build": "f3f70f2",
-  "market_status": "All feeds current",
+  "generated_at": "2026-12-08 19:31 UTC",
+  "build": "561ca46",
+  "market_status": "2 feed issues · 2 stale",
   "headline": [
     "uk10",
     "de10",
@@ -20,12 +20,12 @@
     "uk2": {
       "label": "UK Gilt 2Y",
       "kind": "yield",
-      "value": 4.692846909344964,
-      "date": "2026-12-04",
+      "value": 4.65957063435354,
+      "date": "2026-12-07",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -3.457424479897586,
+      "change_1d": -3.327627499142416,
       "change_5d": null,
       "change_unit": " bp",
       "stale": false,
@@ -34,12 +34,12 @@
     "uk5": {
       "label": "UK Gilt 5Y",
       "kind": "yield",
-      "value": 4.843989196043267,
-      "date": "2026-12-04",
+      "value": 4.803761697252589,
+      "date": "2026-12-07",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -5.965091168979519,
+      "change_1d": -4.0227498790677885,
       "change_5d": null,
       "change_unit": " bp",
       "stale": false,
@@ -48,12 +48,12 @@
     "uk10": {
       "label": "UK Gilt 10Y",
       "kind": "yield",
-      "value": 5.162931963830897,
-      "date": "2026-12-04",
+      "value": 5.132859116054889,
+      "date": "2026-12-07",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -7.21099604507538,
+      "change_1d": -3.007284777600816,
       "change_5d": null,
       "change_unit": " bp",
       "stale": false,
@@ -63,12 +63,12 @@
       "label": "Germany 2Y",
       "kind": "yield",
       "value": 3.03,
-      "date": "2026-12-07",
+      "date": "2026-12-08",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -2.0000000000000018,
-      "change_5d": -3.000000000000025,
+      "change_1d": 0.0,
+      "change_5d": -5.000000000000027,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -76,13 +76,13 @@
     "de5": {
       "label": "Germany 5Y",
       "kind": "yield",
-      "value": 3.06,
-      "date": "2026-12-07",
+      "value": 3.05,
+      "date": "2026-12-08",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -2.0000000000000018,
-      "change_5d": -4.0000000000000036,
+      "change_1d": -1.000000000000023,
+      "change_5d": -7.000000000000028,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -90,13 +90,13 @@
     "de10": {
       "label": "Germany 10Y",
       "kind": "yield",
-      "value": 3.22,
-      "date": "2026-12-07",
+      "value": 3.21,
+      "date": "2026-12-08",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -2.0000000000000018,
-      "change_5d": -3.999999999999959,
+      "change_1d": -1.000000000000023,
+      "change_5d": -6.999999999999984,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -146,13 +146,13 @@
     "gbpusd": {
       "label": "GBP / USD",
       "kind": "fx",
-      "value": 1.2985538424763954,
-      "date": "2026-12-07",
+      "value": 1.2990777338603425,
+      "date": "2026-12-08",
       "source": "ECB reference rates",
       "prefix": "",
       "decimals": 4,
-      "change_1d": 0.283558617242452,
-      "change_5d": -0.4807597683548326,
+      "change_1d": 0.040344217298526885,
+      "change_5d": -0.49614823517503126,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -160,13 +160,13 @@
     "gbpcad": {
       "label": "GBP / CAD",
       "kind": "fx",
-      "value": 1.8461814270347794,
-      "date": "2026-12-07",
+      "value": 1.8527967421248053,
+      "date": "2026-12-08",
       "source": "ECB reference rates",
       "prefix": "",
       "decimals": 4,
-      "change_1d": -0.0807608530676962,
-      "change_5d": -0.9015768656720269,
+      "change_1d": 0.35832421414025983,
+      "change_5d": -0.4577503361205104,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -182,8 +182,9 @@
       "change_1d": -0.3833104471282045,
       "change_5d": 0.49753003673422835,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "audjpy": {
       "label": "AUD / JPY",
@@ -196,19 +197,20 @@
       "change_1d": -0.02407566901921898,
       "change_5d": 0.21176048593225527,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3775.55256,
+      "value": 3767.64545,
       "date": "2026-12-08",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.20069770402726395,
-      "change_5d": 0.382306494860174,
+      "change_1d": -0.009151828254849725,
+      "change_5d": 0.17207662071729857,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +218,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 45.95000076293945,
+      "value": 45.415000915527344,
       "date": "2026-12-08",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.9484292812251844,
-      "change_5d": 7.364831072767064,
+      "change_1d": 1.7497917830253007,
+      "change_5d": 6.114773025157949,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +233,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1354.800048828125,
+      "value": 1331.4000244140625,
       "date": "2026-12-08",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.7286281656598614,
-      "change_5d": 4.633920121821422,
+      "change_1d": -1.0111506011849403,
+      "change_5d": 2.8266893887641364,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -274,13 +276,13 @@
     "vix": {
       "label": "VIX",
       "kind": "index",
-      "value": 21.67,
-      "date": "2026-12-04",
+      "value": 23.26,
+      "date": "2026-12-07",
       "source": "Cboe via FRED",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 17.388949079089922,
-      "change_5d": -8.987820243595113,
+      "change_1d": 7.337332718043377,
+      "change_5d": 6.453089244851262,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -288,13 +290,13 @@
     "hy_oas": {
       "label": "US HY OAS",
       "kind": "spread",
-      "value": 3.55,
-      "date": "2026-12-04",
+      "value": 3.63,
+      "date": "2026-12-07",
       "source": "ICE BofA via FRED",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 6.999999999999984,
-      "change_5d": -13.000000000000034,
+      "change_1d": 8.000000000000007,
+      "change_5d": 2.9999999999999805,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -302,7 +304,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 82.16653965858336,
+      "value": 82.96037375421137,
       "date": "2026-12-08",
       "source": "Derived",
       "decimals": 1,
@@ -406,13 +408,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.626999855041504,
+      "value": 5.5894999504089355,
       "date": "2026-12-08",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.889010721120089,
-      "change_5d": 2.2347322664275637,
+      "change_1d": 2.203329507475771,
+      "change_5d": 1.5534113478403055,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -421,13 +423,13 @@
     "uranium": {
       "label": "Uranium equities proxy (URA)",
       "kind": "price",
-      "value": 29.579999923706055,
-      "date": "2026-12-07",
+      "value": 29.790000915527344,
+      "date": "2026-12-08",
       "source": "Global X Uranium ETF via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -1.8254206849654397,
-      "change_5d": -0.8713144354970392,
+      "change_1d": 0.7099425029172934,
+      "change_5d": -2.29583096374405,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -486,13 +488,13 @@
     "sonia": {
       "label": "SONIA",
       "kind": "yield",
-      "value": 3.986,
-      "date": "2026-12-03",
+      "value": 3.9865,
+      "date": "2026-12-04",
       "source": "Bank of England",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 0.010000000000021103,
-      "change_5d": 0.0300000000000189,
+      "change_1d": 0.04999999999997229,
+      "change_5d": 0.05999999999999339,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -501,12 +503,12 @@
       "label": "€STR",
       "kind": "yield",
       "value": 2.445,
-      "date": "2026-12-04",
+      "date": "2026-12-07",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
       "change_1d": 0.0,
-      "change_5d": 0.19999999999997797,
+      "change_5d": 0.0,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -539,7 +541,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.4903778362554445,
+      "value": 1.4835525328979497,
       "date": "2026-12-08",
       "source": "Derived",
       "decimals": 2,
@@ -549,8 +551,8 @@
     "uk_funding_proxy": {
       "label": "UK 5Y funding proxy",
       "kind": "yield",
-      "value": 8.393989196043266,
-      "date": "2026-12-04",
+      "value": 8.433761697252589,
+      "date": "2026-12-07",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
       "stale": false,
@@ -559,8 +561,8 @@
     "eu_funding_proxy": {
       "label": "Euro 5Y funding proxy",
       "kind": "yield",
-      "value": 6.609999999999999,
-      "date": "2026-12-04",
+      "value": 6.68,
+      "date": "2026-12-07",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
       "stale": false,
@@ -628,7 +630,7 @@
   },
   "signals": {
     "real_estate": {
-      "status": "SUPPORTIVE",
+      "status": "NEUTRAL",
       "summary": "Directional funding pulse from medium-term sovereign yields, overnight benchmarks and credit spreads; derived proxies are not executable loan quotes.",
       "drivers": [
         {
@@ -637,11 +639,11 @@
         },
         {
           "label": "Germany 5Y",
-          "value": "-4 bp"
+          "value": "-7 bp"
         },
         {
           "label": "HY OAS",
-          "value": "-13 bp"
+          "value": "+3 bp"
         },
         {
           "label": "SONIA",
@@ -739,11 +741,13 @@
     },
     {
       "name": "ECB FX JPY",
-      "status": "ok"
+      "status": "error",
+      "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.JPY.EUR.SP00.A?format=csvdata&lastNObservations=260"
     },
     {
       "name": "ECB FX AUD",
-      "status": "ok"
+      "status": "error",
+      "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.AUD.EUR.SP00.A?format=csvdata&lastNObservations=260"
     },
     {
       "name": "Twelve Data XAU/USD",
