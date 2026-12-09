@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-08 23:30 UTC",
-  "build": "45c4399",
-  "market_status": "4 feed issues · 4 stale",
+  "generated_at": "2026-12-09 02:39 UTC",
+  "build": "e3dec20",
+  "market_status": "All feeds current",
   "headline": [
     "uk10",
     "de10",
@@ -174,43 +174,41 @@
     "usdjpy": {
       "label": "USD / JPY",
       "kind": "fx",
-      "value": 160.43258168430742,
-      "date": "2026-12-07",
+      "value": 160.65830721003135,
+      "date": "2026-12-08",
       "source": "ECB reference rates",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -0.3833104471282045,
-      "change_5d": 0.49753003673422835,
+      "change_1d": 0.14069805731113938,
+      "change_5d": 0.4932130951317282,
       "change_unit": "%",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "Required ECB leg unavailable"
+      "stale": false,
+      "feed_status": "ok"
     },
     "audjpy": {
       "label": "AUD / JPY",
       "kind": "fx",
-      "value": 105.75779638393398,
-      "date": "2026-12-07",
+      "value": 105.68292091217855,
+      "date": "2026-12-08",
       "source": "ECB reference rates",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -0.02407566901921898,
-      "change_5d": 0.21176048593225527,
+      "change_1d": -0.07079900897670743,
+      "change_5d": -0.5839908400261162,
       "change_unit": "%",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "Required ECB leg unavailable"
+      "stale": false,
+      "feed_status": "ok"
     },
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3755.81607,
+      "value": 3743.21561,
       "date": "2026-12-09",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.18486689198158324,
-      "change_5d": -0.751068191192239,
+      "change_1d": -0.5197386132483328,
+      "change_5d": -1.0840403527655251,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -218,13 +216,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 45.064998626708984,
-      "date": "2026-12-08",
+      "value": 44.96500015258789,
+      "date": "2026-12-09",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.9656310587507377,
-      "change_5d": 5.296972459540261,
+      "change_1d": 0.09126606358718092,
+      "change_5d": 1.645682683962968,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -233,13 +231,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1328.0999755859375,
-      "date": "2026-12-08",
+      "value": 1327.0999755859375,
+      "date": "2026-12-09",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -1.2565073913801128,
-      "change_5d": 2.571820010970116,
+      "change_1d": -0.17301405039004125,
+      "change_5d": 0.34782424090264996,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -304,8 +302,8 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 83.34219870083419,
-      "date": "2026-12-08",
+      "value": 83.24731674185406,
+      "date": "2026-12-09",
       "source": "Derived",
       "decimals": 1,
       "stale": false,
@@ -384,8 +382,8 @@
     "carry_usdjpy_200d": {
       "label": "USD/JPY vs 200D",
       "kind": "ratio",
-      "value": 0.854609466311973,
-      "date": "2026-12-07",
+      "value": 0.981916507420455,
+      "date": "2026-12-08",
       "source": "Derived from ECB reference rates",
       "decimals": 2,
       "stale": false,
@@ -396,8 +394,8 @@
     "carry_audjpy_200d": {
       "label": "AUD/JPY vs 200D",
       "kind": "ratio",
-      "value": -5.291263435731386,
-      "date": "2026-12-07",
+      "value": -5.335270743823372,
+      "date": "2026-12-08",
       "source": "Derived from ECB reference rates",
       "decimals": 2,
       "stale": false,
@@ -408,13 +406,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.569499969482422,
-      "date": "2026-12-08",
+      "value": 5.599999904632568,
+      "date": "2026-12-09",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 1.8376322789381394,
-      "change_5d": 1.1900396136960811,
+      "change_1d": 1.7719190622118797,
+      "change_5d": 0.1968094314273916,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -456,7 +454,7 @@
       "label": "VIX front future",
       "kind": "index",
       "value": 20.9049,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "Cboe official settlement",
       "decimals": 2,
       "stale": false,
@@ -467,7 +465,7 @@
       "label": "VIX second future",
       "kind": "index",
       "value": 21.3035,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "Cboe official settlement",
       "decimals": 2,
       "stale": false,
@@ -478,7 +476,7 @@
       "label": "VIX front – second",
       "kind": "index",
       "value": -0.3985999999999983,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "Derived from Cboe official settlements",
       "decimals": 2,
       "stale": false,
@@ -510,24 +508,22 @@
       "change_1d": 0.0,
       "change_5d": 0.0,
       "change_unit": " bp",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&lastNObservations=12"
+      "stale": false,
+      "feed_status": "ok"
     },
     "ecb_deposit": {
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.5,
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
       "change_1d": 0.0,
       "change_5d": 0.0,
       "change_unit": " bp",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=12"
+      "stale": false,
+      "feed_status": "ok"
     },
     "us_jp_2y": {
       "label": "US–Japan 2Y spread",
@@ -543,8 +539,8 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.482900085009334,
-      "date": "2026-12-08",
+      "value": 1.496039899404183,
+      "date": "2026-12-09",
       "source": "Derived",
       "decimals": 2,
       "stale": false,
@@ -663,11 +659,11 @@
       "drivers": [
         {
           "label": "USD/JPY vs 200D",
-          "value": "+0.85%"
+          "value": "+0.98%"
         },
         {
           "label": "AUD/JPY vs 200D",
-          "value": "-5.29%"
+          "value": "-5.34%"
         },
         {
           "label": "VIX curve",
@@ -743,13 +739,11 @@
     },
     {
       "name": "ECB FX JPY",
-      "status": "error",
-      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
+      "status": "ok"
     },
     {
       "name": "ECB FX AUD",
-      "status": "error",
-      "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EXR/D.AUD.EUR.SP00.A?format=csvdata&lastNObservations=260"
+      "status": "ok"
     },
     {
       "name": "Twelve Data XAU/USD",
@@ -795,13 +789,11 @@
     },
     {
       "name": "€STR",
-      "status": "error",
-      "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&lastNObservations=12"
+      "status": "ok"
     },
     {
       "name": "ECB deposit facility",
-      "status": "error",
-      "message": "503 Server Error: Service Temporarily Unavailable for url: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=12"
+      "status": "ok"
     }
   ]
 }
