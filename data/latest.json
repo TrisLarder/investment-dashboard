@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-16 23:26 UTC",
-  "build": "2f18433",
-  "market_status": "0 feed issues · 3 stale",
+  "generated_at": "2026-12-17 14:23 UTC",
+  "build": "c5680de",
+  "market_status": "2 feed issues · 6 stale",
   "headline": [
     "uk10",
     "de10",
@@ -20,13 +20,13 @@
     "uk2": {
       "label": "UK Gilt 2Y",
       "kind": "yield",
-      "value": 4.493528248766204,
-      "date": "2026-12-15",
+      "value": 4.436286924947882,
+      "date": "2026-12-16",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -5.529029248278228,
-      "change_5d": -17.3905749604077,
+      "change_1d": -5.724132381832181,
+      "change_5d": -21.91191418253764,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -34,13 +34,13 @@
     "uk5": {
       "label": "UK Gilt 5Y",
       "kind": "yield",
-      "value": 4.608057685067164,
-      "date": "2026-12-15",
+      "value": 4.578297623727122,
+      "date": "2026-12-16",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -5.294519562732525,
-      "change_5d": -18.26541186620121,
+      "change_1d": -2.976006134004283,
+      "change_5d": -20.926004853163693,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -48,13 +48,13 @@
     "uk10": {
       "label": "UK Gilt 10Y",
       "kind": "yield",
-      "value": 4.975227767668642,
-      "date": "2026-12-15",
+      "value": 4.971357034495806,
+      "date": "2026-12-16",
       "source": "Bank of England fitted nominal gilt spot curve",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -3.400684290447842,
-      "change_5d": -13.078565427391275,
+      "change_1d": -0.38707331728362604,
+      "change_5d": -14.425156919843474,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -62,13 +62,13 @@
     "de2": {
       "label": "Germany 2Y",
       "kind": "yield",
-      "value": 2.92,
-      "date": "2026-12-16",
+      "value": 2.97,
+      "date": "2026-12-17",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -2.0000000000000018,
-      "change_5d": -8.000000000000007,
+      "change_1d": 5.000000000000027,
+      "change_5d": -4.999999999999982,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -76,13 +76,13 @@
     "de5": {
       "label": "Germany 5Y",
       "kind": "yield",
-      "value": 2.91,
-      "date": "2026-12-16",
+      "value": 2.97,
+      "date": "2026-12-17",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -2.0000000000000018,
-      "change_5d": -9.999999999999964,
+      "change_1d": 6.000000000000005,
+      "change_5d": -4.999999999999982,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -90,13 +90,13 @@
     "de10": {
       "label": "Germany 10Y",
       "kind": "yield",
-      "value": 3.09,
-      "date": "2026-12-16",
+      "value": 3.14,
+      "date": "2026-12-17",
       "source": "Deutsche Bundesbank current Federal securities",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -1.000000000000023,
-      "change_5d": -8.000000000000007,
+      "change_1d": 5.000000000000027,
+      "change_5d": -2.9999999999999805,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -182,8 +182,9 @@
       "change_1d": -0.017340627376405404,
       "change_5d": 0.5082962283393666,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "audjpy": {
       "label": "AUD / JPY",
@@ -196,19 +197,20 @@
       "change_1d": -0.657169521387535,
       "change_5d": -2.3947725862090707,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3677.55471,
+      "value": 3672.86028,
       "date": "2026-12-17",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.882301978359612,
-      "change_5d": -1.3917740061680783,
+      "change_1d": 0.7535248581747034,
+      "change_5d": -1.5176482489342003,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +218,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 42.810001373291016,
-      "date": "2026-12-16",
+      "value": 43.46500015258789,
+      "date": "2026-12-17",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.29810040726055975,
-      "change_5d": -5.8437938195811885,
+      "change_1d": 5.036126743340419,
+      "change_5d": -0.997653296038159,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +233,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1284.300048828125,
-      "date": "2026-12-16",
+      "value": 1307.0,
+      "date": "2026-12-17",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -1.6314282441873829,
-      "change_5d": -5.259658309376569,
+      "change_1d": 3.8290395060555094,
+      "change_5d": 0.29159369018605386,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -302,8 +304,8 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 85.90410165916069,
-      "date": "2026-12-16",
+      "value": 84.50155911897124,
+      "date": "2026-12-17",
       "source": "Derived",
       "decimals": 1,
       "stale": false,
@@ -406,13 +408,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.346499919891357,
-      "date": "2026-12-16",
+      "value": 5.434500217437744,
+      "date": "2026-12-17",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 1.9643307451872705,
-      "change_5d": -4.158821953605796,
+      "change_1d": 4.059365748582766,
+      "change_5d": -0.739720326945692,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -486,13 +488,13 @@
     "sonia": {
       "label": "SONIA",
       "kind": "yield",
-      "value": 3.9862,
-      "date": "2026-12-14",
+      "value": 3.9852,
+      "date": "2026-12-15",
       "source": "Bank of England",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -0.009999999999976694,
-      "change_5d": 0.0500000000000167,
+      "change_1d": -0.1000000000000334,
+      "change_5d": -0.039999999999995595,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -508,14 +510,15 @@
       "change_1d": 0.0,
       "change_5d": -0.30000000000001137,
       "change_unit": " bp",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     "ecb_deposit": {
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.5,
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
@@ -539,8 +542,8 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.45381927435455,
-      "date": "2026-12-16",
+      "value": 1.4796370684260671,
+      "date": "2026-12-17",
       "source": "Derived",
       "decimals": 2,
       "stale": false,
@@ -549,7 +552,7 @@
     "uk_funding_proxy": {
       "label": "UK 5Y funding proxy",
       "kind": "yield",
-      "value": 8.518057685067165,
+      "value": 8.48829762372712,
       "date": "2026-12-15",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
@@ -559,7 +562,7 @@
     "eu_funding_proxy": {
       "label": "Euro 5Y funding proxy",
       "kind": "yield",
-      "value": 6.82,
+      "value": 6.880000000000001,
       "date": "2026-12-15",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
@@ -633,11 +636,11 @@
       "drivers": [
         {
           "label": "UK 5Y",
-          "value": "-18 bp"
+          "value": "-21 bp"
         },
         {
           "label": "Germany 5Y",
-          "value": "-10 bp"
+          "value": "-5 bp"
         },
         {
           "label": "HY OAS",
@@ -739,7 +742,8 @@
     },
     {
       "name": "ECB FX JPY",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB FX AUD",
@@ -789,7 +793,8 @@
     },
     {
       "name": "€STR",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB deposit facility",
