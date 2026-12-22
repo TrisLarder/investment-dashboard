@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22 15:02 UTC",
-  "build": "c4f6fca",
-  "market_status": "6 feed issues · 9 stale",
+  "generated_at": "2026-12-22 19:17 UTC",
+  "build": "d5e7d20",
+  "market_status": "4 feed issues · 7 stale",
   "headline": [
     "uk10",
     "de10",
@@ -191,28 +191,27 @@
     "audjpy": {
       "label": "AUD / JPY",
       "kind": "fx",
-      "value": 104.77084216262034,
-      "date": "2026-12-21",
+      "value": 105.01883582452304,
+      "date": "2026-12-22",
       "source": "ECB reference rates",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 0.29200532811022306,
-      "change_5d": -0.18872433028476188,
+      "change_1d": 0.23670102939306048,
+      "change_5d": 0.6048081688349916,
       "change_unit": "%",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "Required ECB leg unavailable"
+      "stale": false,
+      "feed_status": "ok"
     },
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3607.3576,
+      "value": 3593.03601,
       "date": "2026-12-22",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.349954939274677,
-      "change_5d": -2.857840715647486,
+      "change_1d": -0.7455761243884584,
+      "change_5d": -3.243505329819696,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -220,13 +219,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 41.665000915527344,
+      "value": 41.44499969482422,
       "date": "2026-12-22",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.6201510465464022,
-      "change_5d": -2.9647371045631976,
+      "change_1d": -1.144900538989213,
+      "change_5d": -3.477106619003534,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -235,13 +234,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1314.300048828125,
+      "value": 1308.9000244140625,
       "date": "2026-12-22",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.1443475470469635,
-      "change_5d": 0.6663659164272806,
+      "change_1d": -0.5546214122947646,
+      "change_5d": 0.25276109756695586,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -292,13 +291,13 @@
     "hy_oas": {
       "label": "US HY OAS",
       "kind": "spread",
-      "value": 3.65,
-      "date": "2026-12-18",
+      "value": 3.57,
+      "date": "2026-12-21",
       "source": "ICE BofA via FRED",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -6.000000000000005,
-      "change_5d": -14.999999999999991,
+      "change_1d": -8.000000000000007,
+      "change_5d": -28.000000000000025,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -306,7 +305,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 86.58004369935443,
+      "value": 86.69407736655646,
       "date": "2026-12-22",
       "source": "Derived",
       "decimals": 1,
@@ -398,8 +397,8 @@
     "carry_audjpy_200d": {
       "label": "AUD/JPY vs 200D",
       "kind": "ratio",
-      "value": -5.906740285711354,
-      "date": "2026-12-21",
+      "value": -5.648942251599931,
+      "date": "2026-12-22",
       "source": "Derived from ECB reference rates",
       "decimals": 2,
       "stale": false,
@@ -410,13 +409,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.463500022888184,
+      "value": 5.4720001220703125,
       "date": "2026-12-22",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.8770335023012166,
-      "change_5d": 4.195666643052909,
+      "change_1d": 1.0339777296968888,
+      "change_5d": 4.357773991291891,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -425,13 +424,13 @@
     "uranium": {
       "label": "Uranium equities proxy (URA)",
       "kind": "price",
-      "value": 30.0,
+      "value": 30.100099563598633,
       "date": "2026-12-22",
       "source": "Global X Uranium ETF via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.8592208424165082,
-      "change_5d": 4.858438867510939,
+      "change_1d": -0.5284225514664231,
+      "change_5d": 5.208314999853325,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -514,22 +513,21 @@
       "change_unit": " bp",
       "stale": true,
       "feed_status": "stale",
-      "feed_error": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&lastNObservations=12"
+      "feed_error": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     "ecb_deposit": {
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.5,
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
       "change_1d": 0.0,
       "change_5d": 0.0,
       "change_unit": " bp",
-      "stale": true,
-      "feed_status": "stale",
-      "feed_error": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=12"
+      "stale": false,
+      "feed_status": "ok"
     },
     "us_jp_2y": {
       "label": "US–Japan 2Y spread",
@@ -545,7 +543,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.51454350488795,
+      "value": 1.5229460842699187,
       "date": "2026-12-22",
       "source": "Derived",
       "decimals": 2,
@@ -555,7 +553,7 @@
     "uk_funding_proxy": {
       "label": "UK 5Y funding proxy",
       "kind": "yield",
-      "value": 8.30060955946408,
+      "value": 8.22060955946408,
       "date": "2026-12-17",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
@@ -565,8 +563,8 @@
     "eu_funding_proxy": {
       "label": "Euro 5Y funding proxy",
       "kind": "yield",
-      "value": 6.71,
-      "date": "2026-12-18",
+      "value": 6.63,
+      "date": "2026-12-21",
       "source": "Derived: sovereign 5Y + US HY OAS (directional, not a lending quote)",
       "decimals": 2,
       "stale": false,
@@ -647,7 +645,7 @@
         },
         {
           "label": "HY OAS",
-          "value": "-15 bp"
+          "value": "-28 bp"
         },
         {
           "label": "SONIA",
@@ -669,7 +667,7 @@
         },
         {
           "label": "AUD/JPY vs 200D",
-          "value": "-5.91%"
+          "value": "-5.65%"
         },
         {
           "label": "VIX curve",
@@ -738,22 +736,21 @@
     },
     {
       "name": "ECB FX GBP",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB FX CAD",
       "status": "error",
-      "message": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/EXR/D.CAD.EUR.SP00.A?format=csvdata&lastNObservations=260"
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB FX JPY",
-      "status": "error",
-      "message": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/EXR/D.JPY.EUR.SP00.A?format=csvdata&lastNObservations=260"
+      "status": "ok"
     },
     {
       "name": "ECB FX AUD",
-      "status": "error",
-      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
+      "status": "ok"
     },
     {
       "name": "Twelve Data XAU/USD",
@@ -800,12 +797,11 @@
     {
       "name": "€STR",
       "status": "error",
-      "message": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/EST/B.EU000A2X2A25.WT?format=csvdata&lastNObservations=12"
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB deposit facility",
-      "status": "error",
-      "message": "504 Server Error: Gateway Time-out for url: https://data-api.ecb.europa.eu/service/data/FM/D.U2.EUR.4F.KR.DFR.LEV?format=csvdata&lastNObservations=12"
+      "status": "ok"
     }
   ]
 }
