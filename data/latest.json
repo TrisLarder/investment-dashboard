@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-23 21:56 UTC",
-  "build": "08e3d33",
-  "market_status": "0 feed issues · 3 stale",
+  "generated_at": "2026-12-24 14:53 UTC",
+  "build": "20e2fbd",
+  "market_status": "2 feed issues · 6 stale",
   "headline": [
     "uk10",
     "de10",
@@ -154,8 +154,9 @@
       "change_1d": -0.18507806571832486,
       "change_5d": 0.013437863497856029,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "gbpcad": {
       "label": "GBP / CAD",
@@ -168,8 +169,9 @@
       "change_1d": -0.0012731361000439811,
       "change_5d": -0.423911355178308,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "usdjpy": {
       "label": "USD / JPY",
@@ -196,19 +198,20 @@
       "change_1d": 0.06403655471212133,
       "change_5d": 1.3351759124018203,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3623.69608,
+      "value": 3636.75782,
       "date": "2026-12-24",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.3656710590163037,
-      "change_5d": -0.8300685768603433,
+      "change_1d": 0.7274426511577614,
+      "change_5d": -0.472607070301867,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +219,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 42.22999954223633,
-      "date": "2026-12-23",
+      "value": 42.650001525878906,
+      "date": "2026-12-24",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 3.057808808983542,
-      "change_5d": 2.0516638379775465,
+      "change_1d": 2.8677625545232788,
+      "change_5d": -1.55116821035024,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +234,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1348.5,
-      "date": "2026-12-23",
+      "value": 1378.199951171875,
+      "date": "2026-12-24",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 3.412576687116564,
-      "change_5d": 7.12582997239164,
+      "change_1d": 2.552267738276681,
+      "change_5d": 4.424905302557325,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -274,13 +277,13 @@
     "vix": {
       "label": "VIX",
       "kind": "index",
-      "value": 17.35,
-      "date": "2026-12-22",
+      "value": 15.68,
+      "date": "2026-12-23",
       "source": "Cboe via FRED",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 2.0588235294117796,
-      "change_5d": -31.69291338582676,
+      "change_1d": -9.625360230547564,
+      "change_5d": -34.03449726546066,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -302,8 +305,8 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 85.808574929672,
-      "date": "2026-12-23",
+      "value": 85.26981687898206,
+      "date": "2026-12-24",
       "source": "Derived",
       "decimals": 1,
       "stale": false,
@@ -406,13 +409,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 5.502500057220459,
-      "date": "2026-12-23",
+      "value": 5.5254998207092285,
+      "date": "2026-12-24",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 2.1156136044905516,
-      "change_5d": 5.361421119946952,
+      "change_1d": 2.116060812029663,
+      "change_5d": 2.1066218992807917,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -421,13 +424,13 @@
     "uranium": {
       "label": "Uranium equities proxy (URA)",
       "kind": "price",
-      "value": 30.530000686645508,
-      "date": "2026-12-23",
+      "value": 30.610000610351562,
+      "date": "2026-12-24",
       "source": "Global X Uranium ETF via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.8922685251864904,
-      "change_5d": 6.71094035418951,
+      "change_1d": 0.2620370845292763,
+      "change_5d": 1.7281503992247371,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -486,13 +489,13 @@
     "sonia": {
       "label": "SONIA",
       "kind": "yield",
-      "value": 3.9842,
-      "date": "2026-12-21",
+      "value": 3.9848,
+      "date": "2026-12-22",
       "source": "Bank of England",
       "prefix": "",
       "decimals": 2,
-      "change_1d": -0.20999999999999908,
-      "change_5d": -0.20000000000002238,
+      "change_1d": 0.05999999999999339,
+      "change_5d": -0.039999999999995595,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -500,13 +503,13 @@
     "estr": {
       "label": "€STR",
       "kind": "yield",
-      "value": 2.446,
-      "date": "2026-12-22",
+      "value": 2.697,
+      "date": "2026-12-23",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 0.1000000000000334,
-      "change_5d": 0.30000000000001137,
+      "change_1d": 25.099999999999987,
+      "change_5d": 25.4,
       "change_unit": " bp",
       "stale": false,
       "feed_status": "ok"
@@ -515,11 +518,11 @@
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.75,
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
-      "change_1d": 25.0,
+      "change_1d": 0.0,
       "change_5d": 25.0,
       "change_unit": " bp",
       "stale": false,
@@ -539,8 +542,8 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.5184772496760983,
-      "date": "2026-12-23",
+      "value": 1.519347752638978,
+      "date": "2026-12-24",
       "source": "Derived",
       "decimals": 2,
       "stale": false,
@@ -649,7 +652,7 @@
         },
         {
           "label": "€STR",
-          "value": "2.45%"
+          "value": "2.70%"
         }
       ]
     },
@@ -731,7 +734,8 @@
     },
     {
       "name": "ECB FX GBP",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB FX CAD",
@@ -743,7 +747,8 @@
     },
     {
       "name": "ECB FX AUD",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "Twelve Data XAU/USD",
