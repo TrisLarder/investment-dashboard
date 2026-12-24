@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-24 18:44 UTC",
-  "build": "660b4b8",
-  "market_status": "1 feed issue · 4 stale",
+  "generated_at": "2026-12-24 22:01 UTC",
+  "build": "38d0972",
+  "market_status": "2 feed issues · 5 stale",
   "headline": [
     "uk10",
     "de10",
@@ -182,8 +182,9 @@
       "change_1d": 0.11849585298620013,
       "change_5d": 0.474443495347332,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok"
+      "stale": true,
+      "feed_status": "stale",
+      "feed_error": "Required ECB leg unavailable"
     },
     "audjpy": {
       "label": "AUD / JPY",
@@ -203,13 +204,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3638.17169,
-      "date": "2026-12-24",
+      "value": 3636.16234,
+      "date": "2026-12-25",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.7666026712608298,
-      "change_5d": -0.4339135960574003,
+      "change_1d": -0.019214646124177115,
+      "change_5d": -0.48884669347027954,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -303,7 +304,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 85.09746287362987,
+      "value": 85.05046383081527,
       "date": "2026-12-24",
       "source": "Derived",
       "decimals": 1,
@@ -540,7 +541,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.5154590501535805,
+      "value": 1.5162964956132974,
       "date": "2026-12-24",
       "source": "Derived",
       "decimals": 2,
@@ -740,7 +741,8 @@
     },
     {
       "name": "ECB FX JPY",
-      "status": "ok"
+      "status": "error",
+      "message": "HTTPSConnectionPool(host='data-api.ecb.europa.eu', port=443): Read timed out. (read timeout=35)"
     },
     {
       "name": "ECB FX AUD",
