@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25 14:47 UTC",
-  "build": "7f0e943",
+  "generated_at": "2026-12-25 18:41 UTC",
+  "build": "584b4ca",
   "market_status": "0 feed issues · 3 stale",
   "headline": [
     "uk10",
@@ -202,13 +202,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3639.78388,
+      "value": 3639.79994,
       "date": "2026-12-25",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 0.08036407988794014,
-      "change_5d": -0.38973571094309545,
+      "change_1d": 0.08080566947130663,
+      "change_5d": -0.3892961956044938,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -302,7 +302,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 85.79539643427951,
+      "value": 85.79577499358747,
       "date": "2026-12-24",
       "source": "Derived",
       "decimals": 1,
@@ -539,7 +539,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.498715336830948,
+      "value": 1.4987087240036756,
       "date": "2026-12-24",
       "source": "Derived",
       "decimals": 2,
