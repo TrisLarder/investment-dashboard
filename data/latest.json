@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-31 22:41 UTC",
-  "build": "acf42e0",
-  "market_status": "0 feed issues · 6 stale",
+  "generated_at": "2027-01-01 15:50 UTC",
+  "build": "970ff32",
+  "market_status": "1 feed issue · 7 stale",
   "headline": [
     "uk10",
     "de10",
@@ -202,13 +202,13 @@
     "gold": {
       "label": "Gold spot",
       "kind": "price",
-      "value": 3575.88973,
+      "value": 3575.96155,
       "date": "2027-01-01",
       "source": "Twelve Data",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": -0.022292137636148457,
-      "change_5d": -1.5693860802851622,
+      "change_1d": -0.020284134168235823,
+      "change_5d": -1.5674091494440323,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok"
@@ -216,13 +216,13 @@
     "silver": {
       "label": "Silver spot (futures proxy)",
       "kind": "price",
-      "value": 42.540000915527344,
+      "value": 42.44200134277344,
       "date": "2026-12-31",
       "source": "COMEX silver futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 5.626465592942775,
-      "change_5d": 2.6024515050117936,
+      "change_1d": 5.383133475480717,
+      "change_5d": 2.36608582107678,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -231,13 +231,13 @@
     "platinum": {
       "label": "Platinum spot (futures proxy)",
       "kind": "price",
-      "value": 1450.9000244140625,
+      "value": 1465.4000244140625,
       "date": "2026-12-31",
       "source": "NYMEX platinum futures fallback via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 5.19867138780461,
-      "change_5d": 7.961901782586223,
+      "change_1d": 6.250005531753766,
+      "change_5d": 9.040851089572222,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -302,7 +302,7 @@
     "gold_silver": {
       "label": "Gold / Silver ratio",
       "kind": "ratio",
-      "value": 84.05946528070665,
+      "value": 84.25525274172482,
       "date": "2026-12-31",
       "source": "Derived",
       "decimals": 1,
@@ -406,13 +406,13 @@
     "copper": {
       "label": "Copper (COMEX)",
       "kind": "price",
-      "value": 6.026000022888184,
+      "value": 5.981500148773193,
       "date": "2026-12-31",
       "source": "COMEX copper futures via Yahoo Finance",
       "prefix": "$",
       "decimals": 2,
-      "change_1d": 10.924991253230765,
-      "change_5d": 11.365741517942563,
+      "change_1d": 10.105849512735166,
+      "change_5d": 10.543344992976111,
       "change_unit": "%",
       "stale": false,
       "feed_status": "ok",
@@ -444,11 +444,12 @@
       "change_1d": 6.451612903225801,
       "change_5d": 124.52999104744853,
       "change_unit": "%",
-      "stale": false,
-      "feed_status": "ok",
+      "stale": true,
+      "feed_status": "stale",
       "long": 2908.0,
       "short": 400.0,
-      "pct_oi": 12.90388968923647
+      "pct_oi": 12.90388968923647,
+      "feed_error": "404 Client Error: Not Found for url: https://www.cftc.gov/files/dea/history/fut_fin_txt_2027.zip"
     },
     "vix_front": {
       "label": "VIX front future",
@@ -515,7 +516,7 @@
       "label": "ECB deposit facility",
       "kind": "yield",
       "value": 2.75,
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "source": "European Central Bank",
       "prefix": "",
       "decimals": 2,
@@ -539,7 +540,7 @@
     "copper_gold": {
       "label": "Copper / Gold",
       "kind": "ratio",
-      "value": 1.6851750131814562,
+      "value": 1.6726969977552453,
       "date": "2026-12-31",
       "source": "Derived",
       "decimals": 2,
@@ -777,7 +778,8 @@
     },
     {
       "name": "CFTC yen TFF",
-      "status": "ok"
+      "status": "error",
+      "message": "404 Client Error: Not Found for url: https://www.cftc.gov/files/dea/history/fut_fin_txt_2027.zip"
     },
     {
       "name": "Cboe VIX settlements",
